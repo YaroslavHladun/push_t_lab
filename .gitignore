@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+env/
+.claude/
+
+# Dataset and Data Files
+pusht/
+*.zarr/
+*.zip
+data/
+
+# Training Outputs
+checkpoints/
+logs/
+runs/
+*.pth
+*.pt
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Rendering outputs
+*.mp4
+*.avi
+*.gif
+screenshots/
